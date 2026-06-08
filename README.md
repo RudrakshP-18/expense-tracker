@@ -1,16 +1,66 @@
-# React + Vite
+# Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
 
-Currently, two official plugins are available:
+Expense Tracker is a full-stack web application that helps users manage and track their daily expenses efficiently. Users can add, update, delete, and monitor expenses in a simple and user-friendly interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+* Add new expenses
+* Edit existing expenses
+* Delete expenses
+* Track daily spending
+* Expense categorization
+* Responsive user interface
+* Real-time data management
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+### Frontend
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React.js
+* Vite
+* CSS / Tailwind CSS
+
+### Backend
+
+* Node.js
+* Express.js
+
+### Database
+
+* MongoDB
+
+## Project Highlights
+
+* Full CRUD Operations
+* REST API Integration
+* Dynamic Data Handling
+* Responsive Design
+* Clean User Interface
+
+## Installation
+
+1. Clone the repository
+
+git clone <repository-link>
+
+2. Install dependencies
+
+npm install
+
+3. Start the application
+
+npm run dev
+
+## Future Improvements
+
+* Expense Analytics Dashboard
+* Monthly Expense Reports
+* Export Data Feature
+* User Authentication
+
+## Author
+
+Rudraksh Pandey
+
